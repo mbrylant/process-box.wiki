@@ -7,4 +7,4 @@ Use the sidebar on the left to navigate sections.
 Contact author:
 * [email](mailto:mbrylant@gmail.com)
 * [twitter](https://twitter.com/mbrylant)
-* [linkedin](uk.linkedin.com/in/mariuszbrylant)
+* [linkedin](http://uk.linkedin.com/in/mariuszbrylant)
