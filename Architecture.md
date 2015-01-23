@@ -1,0 +1,1 @@
+An overview of the key concepts and components of the framework is presented on the below diagram.
