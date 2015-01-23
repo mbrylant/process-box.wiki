@@ -1,4 +1,4 @@
-Process Box has been conceived to allow for _**efficient unit testing of jBPM BPMN process models**_ right from the IDE with **jUnit**.
+Process Box has been conceived to allow for **efficient unit testing of jBPM BPMN process models** right from the IDE with **jUnit**
 
 The intent was to circumvent long polls and allow for the early quality feedback look, therefore aiming to eliminate fundamental errors creeping up into downstream phases of the BPMN process implementation.
 
