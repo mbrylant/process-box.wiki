@@ -1,3 +1,3 @@
 * [Source Code](../)
-* [[Introduction]]
 * [[Motivation]]
+* [[Introduction]]
